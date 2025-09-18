@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Chi tiết giao dịch</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="container mt-4">
+
+<h2 class="mb-3">Chi tiết giao dịch</h2>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Mã giao dịch</th>
+        <td th:text="${giaoDich.maGiaoDich}"></td>
+    </tr>
+    <tr>
+        <th>Loại dịch vụ</th>
+        <td th:text="${giaoDich.loaiDichVu}"></td>
+    </tr>
+    <tr>
+        <th>Ngày giao dịch</th>
+        <td th:text="${giaoDich.ngayGiaoDich}"></td>
+    </tr>
+    <tr>
+        <th>Đơn giá (VND/m²)</th>
+        <td th:text="${giaoDich.donGia}"></td>
+    </tr>
+    <tr>
+        <th>Diện tích (m²)</th>
+        <td th:text="${giaoDich.dienTich}"></td>
+    </tr>
+    <tr>
+        <th>Tên khách hàng</th>
+        <td th:text="${giaoDich.tenKhachHang}"></td>
+    </tr>
+    <tr>
+        <th>Số điện thoại</th>
+        <td th:text="${giaoDich.soDienThoai}"></td>
+    </tr>
+    <tr>
+        <th>Email</th>
+        <td th:text="${giaoDich.email}"></td>
+    </tr>
+</table>
+
+<a th:href="@{/giaodich}" class="btn btn-secondary">Quay lại</a>
+<a th:href="@{|/giaodich/delete/${giaoDich.maGiaoDich}|}"
+   class="btn btn-danger"
+   onclick="return confirm('Bạn có chắc muốn xóa giao dịch này?');">
+    Xóa
+</a>
+
+</body>
+</html>

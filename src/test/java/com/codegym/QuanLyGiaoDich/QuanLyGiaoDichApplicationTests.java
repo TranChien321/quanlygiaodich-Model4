@@ -1,0 +1,13 @@
+package com.codegym.QuanLyGiaoDich;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class QuanLyGiaoDichApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
